@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #f5f7fb;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #25D366, #128C7E);
+  color: white;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.editor-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 1rem;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.toolbar button {
+  padding: 0.5rem 0.75rem;
+  border: none;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+  font-size: 1rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.toolbar button:hover {
+  background: #e8f5ee;
+}
+
+textarea {
+  width: 100%;
+  min-height: 260px;      /* ⬅ enough for ~200 chars */
+  padding: 1.25rem;
+  font-size: 1.05rem;
+  line-height: 1.6;       /* ⬅ improves readability */
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  resize: vertical;
+}
+
+.output-section {
+  margin-top: 1.5rem;
+  background: white;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.output-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#output {
+  white-space: pre-wrap;
+  margin-top: 0.75rem;
+  font-family: monospace;
+}
+
+#copy {
+  background: #25D366;
+  color: white;
+  border: none;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#copy:hover {
+  background: #1da851;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.6rem;
+  }
+}
+

@@ -1,0 +1,1 @@
+{:browser-repl true, :main text2whatsapp.core, :output-to "build/app.js", :optimizations :simple, :output-dir "out", :aot-cache true}

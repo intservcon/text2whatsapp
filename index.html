@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Text2Whatsapp</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header>
+    <h1>Text2Whatsapp</h1>
+    <p>Format your text perfectly for WhatsApp</p>
+  </header>
+
+  <main class="editor-container">
+    <div class="toolbar">
+      <button data-format="bold"><b>B</b></button>
+      <button data-format="italic"><i>I</i></button>
+      <button data-format="strike"><s>S</s></button>
+      <button data-format="mono">Mono</button>
+      <button data-format="bullet">• List</button>
+    </div>
+
+    <textarea
+      id="input"
+      placeholder="Type or paste your text here..."
+    ></textarea>
+
+    <section class="output-section">
+      <div class="output-header">
+        <h2>WhatsApp Output</h2>
+        <button id="copy">Copy</button>
+      </div>
+      <pre id="output"></pre>
+    </section>
+  </main>
+
+  <script src="build/app.js"></script>
+</body>
+</html>
+
